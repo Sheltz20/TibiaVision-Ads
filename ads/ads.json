@@ -1,5 +1,11 @@
 [
   {
+    "id": "xmas2026",
+    "imageUrl": "https://raw.githubusercontent.com/Sheltz20/TibiaVision-Ads/main/ads/xmas2026.png",
+    "clickUrl": "https://tibiavision.com/purchase",
+    "label": "Christmas sale - code XMAS2026"
+  },
+  {
     "id": "tibiablackjack",
     "imageUrl": "https://raw.githubusercontent.com/Sheltz20/TibiaVision-Ads/main/ads/tibiablackjackMobile_1.png",
     "clickUrl": "https://tbj.one/?ref=BennyTV",
